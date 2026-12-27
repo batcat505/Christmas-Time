@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cabin gifts</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <canvas id="snowCanvas"></canvas>
+
+  <header class="banner">
+    <div class="lights" aria-hidden="true">
+      <span class="bulb r"></span>
+      <span class="bulb g"></span>
+      <span class="bulb y"></span>
+      <span class="bulb b"></span>
+      <span class="bulb r"></span>
+      <span class="bulb g"></span>
+      <span class="bulb y"></span>
+      <span class="bulb b"></span>
+      <span class="bulb r"></span>
+      <span class="bulb g"></span>
+      <span class="bulb y"></span>
+      <span class="bulb b"></span>
+    </div>
+    <h1 class="title">the giving tree</h1>
+    <div class="lights" aria-hidden="true">
+      <span class="bulb b"></span>
+      <span class="bulb y"></span>
+      <span class="bulb g"></span>
+      <span class="bulb r"></span>
+      <span class="bulb b"></span>
+      <span class="bulb y"></span>
+      <span class="bulb g"></span>
+      <span class="bulb r"></span>
+      <span class="bulb b"></span>
+      <span class="bulb y"></span>
+      <span class="bulb g"></span>
+      <span class="bulb r"></span>
+    </div>
+  </header>
+
+  <main id="scene">
+    <img class="cabin" src="wooden-cabin.png" alt="cabin">
+    <img class="cat" src="Ginger.png" alt="cat">
+  </main>
+
+  <div class="hud">
+    <span id="giftCount">0 gifts</span>
+    <button id="hangButton" type="button">leave a gift</button>
+  </div>
+
+  <dialog id="writeBox">
+    <form id="form">
+      <h2>leave a gift</h2>
+
+      <div id="picker">
+        <label><input type="radio" name="gift" value="Green-Present.png" checked><img src="Green-Present.png" alt="green gift"></label>
+        <label><input type="radio" name="gift" value="Red-Present.png"><img src="Red-Present.png" alt="red gift"></label>
+        <label><input type="radio" name="gift" value="Blue-Present.png"><img src="Blue-Present.png" alt="blue gift"></label>
+      </div>
+
+      <label for="nameInput">your name</label>
+      <input id="nameInput" type="text" maxlength="30" required>
+
+      <label for="messageInput">note</label>
+      <textarea id="messageInput" maxlength="200" rows="3" required></textarea>
+
+      <button type="submit">drop gift</button>
+      <button type="button" id="formCancel">cancel</button>
+    </form>
+  </dialog>
+
+  <dialog id="readBox">
+    <img id="readGift" alt="" width="80">
+    <p id="readMessage"></p>
+    <p id="readName"></p>
+    <button id="closeButton" type="button">close</button>
+  </dialog>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
